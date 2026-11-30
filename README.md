@@ -1,4 +1,4 @@
-## Hi there 👋
+## AIP-YOLO is an object detection model tailored for multi-weather scenarios. The experiments of this model primarily focus on power visual object detection. Upon the publication of our paper, the anonymized datasets and the model source code will be released and updated on this page for academic use and discussion.
 
 <!--
 **fffsl/fffsl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
